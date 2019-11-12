@@ -1,0 +1,3 @@
+Plots of high dimensional data can sometimes be easier to read with compressed x-axis. We use [polar coordinates](https://ggplot2.tidyverse.org/reference/coord_polar.html) to compress the x-axis to a point and created a function to compute the standard error of the mean to represent some of the uncertainty in the data using the `sqrt` and `length` functions in base R and the `var` from the `stats` library.
+
+More on making polar barplots from [this blog](http://rstudio-pubs-static.s3.amazonaws.com/72298_c1ba7f77276a4f27a0f375cadc9fac5d.html).
